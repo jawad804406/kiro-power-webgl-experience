@@ -633,6 +633,38 @@
     // Unpause again after 1000ms (final failsafe)
     setTimeout(forceUnpause, 1000);
     
+    // CRITICAL: Auto-trigger click to start app
+    // The app requires user interaction, so simulate it after loader
+    setTimeout(() => {
+      // Try multiple methods to start the app
+      
+      // Method 1: Trigger click on body
+      document.body.click();
+      console.log('[KIRO LOADER] Triggered click on body');
+      
+      // Method 2: Dispatch custom event
+      window.dispatchEvent(new Event('click', { bubbles: true }));
+      
+      // Method 3: If Main exists, try to start it
+      if (typeof Main !== 'undefined' && Main.start) {
+        try {
+          Main.start();
+          console.log('[KIRO LOADER] Called Main.start()');
+        } catch (e) {
+          console.warn('[KIRO LOADER] Could not call Main.start():', e);
+        }
+      }
+      
+      // Method 4: Trigger pointer event
+      const pointerEvent = new PointerEvent('pointerdown', {
+        bubbles: true,
+        cancelable: true,
+        view: window
+      });
+      document.body.dispatchEvent(pointerEvent);
+      
+    }, 100);
+    
     // REMOVED: Visibility listener causes reverse animation bug
     // The app's own visibility handler is sufficient after initial unpause
     
