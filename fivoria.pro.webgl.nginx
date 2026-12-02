@@ -75,7 +75,7 @@ server {
     
     # WebGL Application - Static files
     root /var/www/kiro-webgl;
-    index home.html index.html;
+    index index.html home.html;
     
     # Clean URLs - remove .html extension
     location / {
