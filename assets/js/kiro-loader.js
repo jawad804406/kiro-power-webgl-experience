@@ -581,36 +581,56 @@
     document.body.style.overflow = '';
     
     // CRITICAL FIX: Ensure canvas is visible and rendering
-    setTimeout(() => {
-      // Make canvas visible
-      const canvas = document.querySelector('canvas');
-      if (canvas) {
-        canvas.style.opacity = '1';
-        canvas.style.visibility = 'visible';
-      }
-      
-      // Ensure World.ELEMENT is visible
-      if (typeof World !== 'undefined' && World.ELEMENT && World.ELEMENT.div) {
-        World.ELEMENT.div.style.opacity = '1';
-        World.ELEMENT.div.style.visibility = 'visible';
-      }
-      
-      // CRITICAL: Unpause World.NUKE if it's paused
+    // Make canvas visible immediately (no setTimeout)
+    const canvas = document.querySelector('canvas');
+    if (canvas) {
+      canvas.style.opacity = '1';
+      canvas.style.visibility = 'visible';
+    }
+    
+    // Ensure World.ELEMENT is visible
+    if (typeof World !== 'undefined' && World.ELEMENT && World.ELEMENT.div) {
+      World.ELEMENT.div.style.opacity = '1';
+      World.ELEMENT.div.style.visibility = 'visible';
+    }
+    
+    // CRITICAL: Unpause World.NUKE IMMEDIATELY - multiple attempts
+    function forceUnpause() {
       if (typeof World !== 'undefined' && World.NUKE) {
         World.NUKE.paused = false;
-        console.log('[KIRO LOADER] Unpaused World.NUKE');
+        console.log('[KIRO LOADER] Unpaused World.NUKE (attempt)');
       }
       
       // Force a render frame
       if (typeof RenderManager !== 'undefined' && RenderManager.render) {
         RenderManager.render();
       }
-      
-      // Dispatch event to signal loader complete
-      window.dispatchEvent(new CustomEvent('KiroLoaderComplete'));
-      
-      console.log('[KIRO LOADER] Complete - Canvas visible, rendering active');
-    }, 100);
+    }
+    
+    // Unpause immediately
+    forceUnpause();
+    
+    // Unpause again after 50ms (failsafe)
+    setTimeout(forceUnpause, 50);
+    
+    // Unpause again after 200ms (double failsafe)
+    setTimeout(forceUnpause, 200);
+    
+    // Unpause again after 500ms (triple failsafe)
+    setTimeout(forceUnpause, 500);
+    
+    // Listen for visibility change and unpause
+    document.addEventListener('visibilitychange', function handleVisibility() {
+      if (!document.hidden) {
+        forceUnpause();
+        console.log('[KIRO LOADER] Unpaused on visibility change');
+      }
+    }, { once: false });
+    
+    // Dispatch event to signal loader complete
+    window.dispatchEvent(new CustomEvent('KiroLoaderComplete'));
+    
+    console.log('[KIRO LOADER] Complete - Canvas visible, rendering active');
     
     loaderElement = null;
     
@@ -629,11 +649,22 @@
       
       console.log('[KIRO LOADER] Ready to exit - preparing scene');
       
-      // Ensure World.NUKE is unpaused before navigation
-      if (typeof World !== 'undefined' && World.NUKE) {
-        World.NUKE.paused = false;
-        console.log('[KIRO LOADER] Unpaused World.NUKE before exit');
+      // CRITICAL: Unpause World.NUKE BEFORE exit animation - multiple times
+      function unpauseNuke() {
+        if (typeof World !== 'undefined' && World.NUKE) {
+          World.NUKE.paused = false;
+          console.log('[KIRO LOADER] Force unpaused World.NUKE');
+        }
       }
+      
+      // Unpause immediately
+      unpauseNuke();
+      
+      // Unpause again after 100ms
+      setTimeout(unpauseNuke, 100);
+      
+      // Unpause again after 300ms
+      setTimeout(unpauseNuke, 300);
       
       // Set router state to particles
       if (typeof AppState !== 'undefined') {
@@ -677,6 +708,33 @@
    */
   function init() {
     console.log('[KIRO LOADER] Initializing...');
+    
+    // CRITICAL: Setup continuous unpause monitor
+    // This handles the "tab switch" bug where World.NUKE gets paused
+    let unpaused = false;
+    function continuousUnpause() {
+      if (typeof World !== 'undefined' && World.NUKE && unpaused) {
+        if (World.NUKE.paused) {
+          World.NUKE.paused = false;
+          console.log('[KIRO LOADER] Auto-unpaused World.NUKE');
+        }
+      }
+    }
+    
+    // Check every 100ms
+    const unpauseInterval = setInterval(continuousUnpause, 100);
+    
+    // Stop checking after 5 seconds (loader will be gone by then)
+    setTimeout(() => {
+      clearInterval(unpauseInterval);
+      unpaused = false;
+    }, 5000);
+    
+    // Mark as ready to unpause after 1 second (scene should be loaded)
+    setTimeout(() => {
+      unpaused = true;
+      console.log('[KIRO LOADER] Unpause monitor active');
+    }, 1000);
     
     // Create loader HTML
     createLoader();
