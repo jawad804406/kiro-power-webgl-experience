@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KIRO POWER - WebGL Experience</title>
+    <meta name="description" content="Immersive WebGL 3D particle experience with cinematic KIRO POWER loader - Kiroween 2026 Hackathon">
+    
+    <!-- KIRO POWER Cinematic Loader -->
+    <link rel="stylesheet" href="assets/css/kiro-loader.css">
+    
+    <!-- GSAP for premium animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0b0d 0%, #1a1b1f 100%);
+            color: #fff;
+            overflow-x: hidden;
+        }
+        
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(255, 121, 27, 0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        
+        .hero-content {
+            max-width: 1200px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease-out 2.5s both;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .logo {
+            font-size: 4rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #FF791B 0%, #FFA500 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+            letter-spacing: -2px;
+        }
+        
+        .tagline {
+            font-size: 1.5rem;
+            color: #aaa;
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+        
+        .description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #ccc;
+            margin-bottom: 3rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .feature {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 121, 27, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .feature:hover {
+            transform: translateY(-5px);
+            border-color: rgba(255, 121, 27, 0.5);
+            background: rgba(255, 255, 255, 0.08);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-title {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: #FF791B;
+        }
+        
+        .feature-desc {
+            color: #aaa;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+        
+        .btn {
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #FF791B 0%, #FFA500 100%);
+            color: #000;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(255, 121, 27, 0.4);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: #FF791B;
+            border: 2px solid #FF791B;
+        }
+        
+        .btn-secondary:hover {
+            background: rgba(255, 121, 27, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .tech-stack {
+            margin-top: 4rem;
+            padding-top: 3rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .tech-title {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: #FF791B;
+        }
+        
+        .tech-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+        }
+        
+        .tech-badge {
+            padding: 0.5rem 1.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #ccc;
+            border: 1px solid rgba(255, 121, 27, 0.3);
+        }
+        
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2.5rem;
+            }
+            
+            .tagline {
+                font-size: 1.2rem;
+            }
+            
+            .description {
+                font-size: 1rem;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- KIRO POWER Loader Script - loads immediately -->
+    <script src="assets/js/kiro-loader.js"></script>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h1 class="logo">KIRO POWER</h1>
+            <p class="tagline">Cinematic WebGL Experience</p>
+            <p class="description">
+                An immersive 3D particle experience featuring ultra-modern cinematic loading animations, 
+                GSAP choreography, and cutting-edge web technology. Built for Kiroween 2026 Hackathon.
+            </p>
+            
+            <div class="cta-buttons">
+                <a href="https://github.com/jawad804406/kiro-power-webgl-experience" class="btn btn-primary" target="_blank">
+                    View on GitHub
+                </a>
+                <a href="/debug-loader" class="btn btn-secondary">
+                    Debug Loader
+                </a>
+            </div>
+            
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Cinematic Loader</h3>
+                    <p class="feature-desc">Ultra-premium 2-second loading experience with GSAP animations, particles, hexagons, and smooth transitions.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">🎨</div>
+                    <h3 class="feature-title">Modern Design</h3>
+                    <p class="feature-desc">Inspired by Active Theory and Kommodo, featuring corner brackets, tech lines, counters, and progress indicators.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">🚀</div>
+                    <h3 class="feature-title">Optimized Performance</h3>
+                    <p class="feature-desc">Gzip compression, HTTP/2, clean URLs, and 30-day asset caching for lightning-fast load times.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">🔒</div>
+                    <h3 class="feature-title">Production Ready</h3>
+                    <p class="feature-desc">SSL/TLS encryption, security headers, SEO optimization, and deployed on enterprise VPS infrastructure.</p>
+                </div>
+            </div>
+            
+            <div class="tech-stack">
+                <h2 class="tech-title">Technology Stack</h2>
+                <div class="tech-list">
+                    <span class="tech-badge">WebGL</span>
+                    <span class="tech-badge">Three.js</span>
+                    <span class="tech-badge">GSAP 3.12.5</span>
+                    <span class="tech-badge">HTML5</span>
+                    <span class="tech-badge">CSS3</span>
+                    <span class="tech-badge">JavaScript ES6+</span>
+                    <span class="tech-badge">Nginx</span>
+                    <span class="tech-badge">Let's Encrypt SSL</span>
+                    <span class="tech-badge">HTTP/2</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
