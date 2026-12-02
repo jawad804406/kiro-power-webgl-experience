@@ -605,6 +605,17 @@
       if (typeof RenderManager !== 'undefined' && RenderManager.render) {
         RenderManager.render();
       }
+      
+      // CRITICAL FIX: Trigger focus event to unpause app
+      // This fixes the "tab switch" bug
+      if (typeof Events !== 'undefined' && Events.emitter) {
+        try {
+          Events.emitter._fireEvent(Events.VISIBILITY, { type: 'focus' });
+          console.log('[KIRO LOADER] Fired focus event');
+        } catch (e) {
+          console.warn('[KIRO LOADER] Could not fire focus event:', e);
+        }
+      }
     }
     
     // Unpause immediately
@@ -618,6 +629,9 @@
     
     // Unpause again after 500ms (triple failsafe)
     setTimeout(forceUnpause, 500);
+    
+    // Unpause again after 1000ms (final failsafe)
+    setTimeout(forceUnpause, 1000);
     
     // Listen for visibility change and unpause
     document.addEventListener('visibilitychange', function handleVisibility() {
