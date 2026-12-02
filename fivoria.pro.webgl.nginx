@@ -1,0 +1,94 @@
+# HTTP - redirect to HTTPS
+server {
+    listen 127.0.0.1:2080;
+    server_name fivoria.pro www.fivoria.pro;
+    location /.well-known/acme-challenge/ {
+        root /var/www/certbot;
+    }
+    location / {
+        return 301 https://fivoria.pro$request_uri;
+    }
+}
+
+# HTTPS - KIRO WebGL Experience
+server {
+    listen 127.0.0.1:2443 ssl;
+    http2 on;
+    server_name fivoria.pro www.fivoria.pro;
+    
+    ssl_certificate     /etc/letsencrypt/live/fivoria.pro/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/fivoria.pro/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_prefer_server_ciphers off;
+    ssl_session_cache shared:SSL:10m;
+    ssl_session_timeout 1d;
+    
+    # Redirect www to non-www
+    if ($host = www.fivoria.pro) {
+        return 301 https://fivoria.pro$request_uri;
+    }
+    
+    # Security headers
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+    
+    client_max_body_size 50m;
+    
+    # Gzip compression
+    gzip on;
+    gzip_vary on;
+    gzip_min_length 1024;
+    gzip_types text/plain text/css application/json application/javascript text/xml application/xml application/xml+rss text/javascript image/svg+xml application/wasm;
+    
+    # API backend - preserve existing API routes
+    location /api/ {
+        proxy_pass http://127.0.0.1:4000;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 60s;
+    }
+    
+    # Socket.io realtime - preserve existing websocket
+    location /socket.io/ {
+        proxy_pass http://127.0.0.1:5000;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 86400s;
+    }
+    
+    # Uploads - preserve existing uploads
+    location /uploads/ {
+        alias /var/lib/fivoria/public/;
+        expires 30d;
+        add_header Cache-Control "public, immutable";
+    }
+    
+    # WebGL Application - Static files
+    root /var/www/kiro-webgl;
+    index home.html index.html;
+    
+    # Clean URLs - remove .html extension
+    location / {
+        try_files $uri $uri.html $uri/ =404;
+    }
+    
+    # Static assets caching
+    location ~* \.(js|css|png|jpg|jpeg|gif|ico|svg|woff|woff2|ttf|eot|mp3|wav|bin|json|wasm|vs)$ {
+        expires 30d;
+        add_header Cache-Control "public, immutable";
+        access_log off;
+    }
+    
+    access_log /var/log/nginx/fivoria.pro.access.log;
+    error_log  /var/log/nginx/fivoria.pro.error.log;
+}
