@@ -633,13 +633,8 @@
     // Unpause again after 1000ms (final failsafe)
     setTimeout(forceUnpause, 1000);
     
-    // Listen for visibility change and unpause
-    document.addEventListener('visibilitychange', function handleVisibility() {
-      if (!document.hidden) {
-        forceUnpause();
-        console.log('[KIRO LOADER] Unpaused on visibility change');
-      }
-    }, { once: false });
+    // REMOVED: Visibility listener causes reverse animation bug
+    // The app's own visibility handler is sufficient after initial unpause
     
     // Dispatch event to signal loader complete
     window.dispatchEvent(new CustomEvent('KiroLoaderComplete'));
@@ -723,32 +718,8 @@
   function init() {
     console.log('[KIRO LOADER] Initializing...');
     
-    // CRITICAL: Setup continuous unpause monitor
-    // This handles the "tab switch" bug where World.NUKE gets paused
-    let unpaused = false;
-    function continuousUnpause() {
-      if (typeof World !== 'undefined' && World.NUKE && unpaused) {
-        if (World.NUKE.paused) {
-          World.NUKE.paused = false;
-          console.log('[KIRO LOADER] Auto-unpaused World.NUKE');
-        }
-      }
-    }
-    
-    // Check every 100ms
-    const unpauseInterval = setInterval(continuousUnpause, 100);
-    
-    // Stop checking after 5 seconds (loader will be gone by then)
-    setTimeout(() => {
-      clearInterval(unpauseInterval);
-      unpaused = false;
-    }, 5000);
-    
-    // Mark as ready to unpause after 1 second (scene should be loaded)
-    setTimeout(() => {
-      unpaused = true;
-      console.log('[KIRO LOADER] Unpause monitor active');
-    }, 1000);
+    // REMOVED: Continuous monitor was interfering with app's own pause/resume
+    // The 5 unpause attempts + focus event trigger are sufficient
     
     // Create loader HTML
     createLoader();
