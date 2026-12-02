@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "type": "BufferGeometry"
+  },
+  "data": {
+    "attributes": {
+      "position": {
+        "type": "Float32Array",
+        "itemSize": 3,
+        "array": [
+          0, 0, 0,
+          1, 0, 0,
+          0, 1, 0
+        ]
+      },
+      "normal": {
+        "type": "Float32Array",
+        "itemSize": 3,
+        "array": [
+          0, 0, 1,
+          0, 0, 1,
+          0, 0, 1
+        ]
+      },
+      "uv": {
+        "type": "Float32Array",
+        "itemSize": 2,
+        "array": [
+          0, 0,
+          1, 0,
+          0, 1
+        ]
+      }
+    }
+  }
+}

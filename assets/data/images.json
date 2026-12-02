@@ -1,0 +1,63 @@
+[
+  {
+    "time": 32,
+    "flip": true,
+    "src": "amai.jpg"
+  },
+  {
+    "time": 53,
+    "src": "urban1.jpg"
+  },
+  {
+    "time": 77,
+    "src": "worldoftomrrow.jpg"
+  },
+  {
+    "time": 95,
+    "src": "verticalfarm1.jpg"
+  },
+  {
+    "time": 105,
+    "src": "verticalfarm2.jpg"
+  },
+  {
+    "time": 122,
+    "flip": true,
+    "src": "london.jpg"
+  },
+  {
+    "time": 132,
+    "flip": true,
+    "src": "curio.jpg"
+  },
+  {
+    "time": 150,
+    "flip": true,
+    "src": "amsterdam.jpg"
+  },
+  {
+    "time": 174,
+    "src": "smarttraffic.jpg"
+  },
+  {
+    "time": 193,
+    "src": "copenhagen2.jpg"
+  },
+  {
+    "time": 207,
+    "src": "dive.jpg"
+  },
+  {
+    "time": 225,
+    "src": "reefhealth.jpg"
+  },
+  {
+    "time": 235,
+    "flip": true,
+    "src": "underwater.jpg"
+  },
+  {
+    "time": 260,
+    "src": "holding-hands.jpg"
+  }
+]

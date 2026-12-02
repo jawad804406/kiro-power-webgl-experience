@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KIRO Loader Debug</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #0a0b0d;
+            color: #fff;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .debug-panel {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: rgba(0,0,0,0.9);
+            border: 2px solid #FF791B;
+            padding: 15px;
+            border-radius: 8px;
+            max-width: 400px;
+            z-index: 9999999;
+            font-size: 12px;
+        }
+        .debug-title {
+            color: #FF791B;
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        .debug-item {
+            margin: 5px 0;
+            padding: 5px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 3px;
+        }
+        .status-ok { color: #4ade80; }
+        .status-warn { color: #fbbf24; }
+        .status-error { color: #f87171; }
+        .open-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 15px 25px;
+            background: #FF791B;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: bold;
+            z-index: 9999999;
+        }
+        .open-btn:hover {
+            background: #ff8c3a;
+        }
+        h1 {
+            color: #FF791B;
+        }
+    </style>
+</head>
+<body>
+    <div class="debug-panel" id="debugPanel">
+        <div class="debug-title">🔍 KIRO LOADER DEBUG</div>
+        <div id="debugContent">Initializing...</div>
+    </div>
+
+    <h1>KIRO Loader Debug Page</h1>
+    <p>Open Console (F12) for detailed logs</p>
+    <p>Debug panel (top-right) shows real-time status</p>
+    
+    <button class="open-btn" onclick="openMainPage()">Open Main Project →</button>
+
+    <script>
+        const debugContent = document.getElementById('debugContent');
+        
+        function updateDebug(html) {
+            debugContent.innerHTML = html;
+        }
+        
+        function checkStatus() {
+            let html = '';
+            
+            // Check if loader exists
+            const loader = document.getElementById('kiro-loader');
+            html += `<div class="debug-item ${loader ? 'status-warn' : 'status-ok'}">
+                Loader: ${loader ? '⚠️ Visible' : '✓ Hidden'}
+            </div>`;
+            
+            // Check canvas
+            const canvas = document.querySelector('canvas');
+            if (canvas) {
+                const opacity = canvas.style.opacity || 'unset';
+                const visibility = canvas.style.visibility || 'visible';
+                html += `<div class="debug-item ${opacity === '0' || visibility === 'hidden' ? 'status-error' : 'status-ok'}">
+                    Canvas: ${opacity === '0' || visibility === 'hidden' ? '❌ Hidden' : '✓ Visible'}
+                    <br><small>Opacity: ${opacity}, Visibility: ${visibility}</small>
+                </div>`;
+            } else {
+                html += `<div class="debug-item status-warn">Canvas: ⚠️ Not found</div>`;
+            }
+            
+            // Check World.NUKE
+            if (typeof World !== 'undefined' && World.NUKE) {
+                const paused = World.NUKE.paused;
+                html += `<div class="debug-item ${paused ? 'status-error' : 'status-ok'}">
+                    World.NUKE: ${paused ? '❌ PAUSED' : '✓ Running'}
+                </div>`;
+            } else {
+                html += `<div class="debug-item status-warn">World.NUKE: ⚠️ Not initialized</div>`;
+            }
+            
+            // Check Router state
+            if (typeof AppState !== 'undefined') {
+                try {
+                    const route = AppState.get('Router/state');
+                    html += `<div class="debug-item status-ok">
+                        Route: ${route || 'none'}
+                    </div>`;
+                } catch (e) {
+                    html += `<div class="debug-item status-warn">Route: ⚠️ Error</div>`;
+                }
+            }
+            
+            updateDebug(html);
+        }
+        
+        // Check status every 500ms
+        setInterval(checkStatus, 500);
+        checkStatus();
+        
+        // Log events
+        window.addEventListener('KiroLoaderComplete', () => {
+            console.log('✅ KiroLoaderComplete event fired');
+        });
+        
+        window.addEventListener('KiroAppReady', () => {
+            console.log('✅ KiroAppReady event fired');
+        });
+        
+        function openMainPage() {
+            window.location.href = 'home.html';
+        }
+        
+        console.log('🔍 Debug page loaded');
+        console.log('📊 Check the debug panel (top-right) for status');
+        console.log('🚀 Click button to open main project');
+    </script>
+</body>
+</html>

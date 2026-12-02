@@ -1,0 +1,92 @@
+[
+  {
+    "time": 0.1,
+    "animations": [
+      {
+        "uniform": "uFinish",
+        "value": 0,
+        "ease": "easeInCubic",
+        "time": 2000
+      },
+      {
+        "uniform": "uStoryFog",
+        "value": 0,
+        "ease": "easeOutCubic",
+        "time": 15000
+      },
+      {
+        "uniform": "uElevate",
+        "value": 0,
+        "ease": "easeOutCubic",
+        "time": 15000
+      }
+    ]
+  },
+  {
+    "time": 50,
+    "animations": [
+      {
+        "uniform": "uStoryFog",
+        "value": 1,
+        "ease": "easeOutCubic",
+        "time": 35000
+      }
+    ]
+  },
+  {
+    "time": 75,
+    "animations": [
+      {
+        "uniform": "uStoryFog",
+        "value": 0,
+        "ease": "easeOutCubic",
+        "time": 3000
+      }
+    ]
+  },
+  {
+    "time": 200,
+    "animations": [
+      {
+        "uniform": "uElevate",
+        "value": 1,
+        "ease": "easeInCubic",
+        "time": 30000
+      }
+    ]
+  },
+  {
+    "time": 230,
+    "animations": [
+      {
+        "uniform": "uFinish",
+        "value": 1,
+        "ease": "easeInCubic",
+        "time": 45000
+      },
+      {
+        "uniform": "uElevate",
+        "value": 0,
+        "ease": "easeOutSine",
+        "time": 30000
+      }
+    ]
+  },
+  {
+    "time": 277,
+    "animations": [
+      {
+        "uniform": "uFinish",
+        "value": 0,
+        "ease": "easeInCubic",
+        "time": 10000
+      },
+      {
+        "uniform": "uStoryFog",
+        "value": 1,
+        "ease": "easeOutCubic",
+        "time": 10000
+      }
+    ]
+  }
+]

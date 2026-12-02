@@ -1,0 +1,1568 @@
+{
+    "CAMERA_Element_1_CreditsViewmoveXY": [
+        0.5,
+        0.2
+    ],
+    "CAMERA_Element_1_CreditsViewgroupPos": [
+        0,
+        0,
+        0
+    ],
+    "CAMERA_Element_1_CreditsViewposition": [
+        0,
+        0,
+        5
+    ],
+    "CAMERA_Element_2_ParticleSkymoveXY": [
+        -6,
+        4
+    ],
+    "CAMERA_Element_2_ParticleSkyposition": [
+        0,
+        0,
+        0
+    ],
+    "CAMERA_Element_6_ParticleScenegroupPos": [
+        0,
+        0,
+        0
+    ],
+    "CAMERA_Element_6_ParticleScenefov": 65,
+    "CAMERA_Element_6_ParticleScenefar": 250,
+    "CAMERA_Element_6_ParticleScenelookAt": [
+        0,
+        0,
+        -1
+    ],
+    "CAMERA_Element_6_ParticleScenemoveXY": [
+        -6,
+        2
+    ],
+    "CAMERA_Element_6_ParticleSceneposition": [
+        0,
+        0,
+        6
+    ],
+    "CAMERA_Element_8_LandingScenewobbleSpeed": 0.2,
+    "CAMERA_Element_8_LandingScenewobbleStrength": 1,
+    "CAMERA_Element_8_LandingScenedeltaRotate": 10,
+    "CAMERA_Element_8_LandingScenefov": 25,
+    "CAMERA_Element_8_LandingScenegroupPos": [
+        0,
+        0,
+        0
+    ],
+    "CAMERA_Element_8_LandingScenelookAt": [
+        0,
+        0,
+        2
+    ],
+    "CAMERA_Element_8_LandingScenemoveXY": [
+        -5,
+        2
+    ],
+    "CAMERA_Element_8_LandingSceneposition": [
+        0,
+        0,
+        10
+    ],
+    "CeilingShader/CeilingShader/Element_3_ParticleSky/uAlpha": 1,
+    "BackgroundShader/BackgroundShader/Element_0_CreditsView/uColor4": "#00ffcc",
+    "BackgroundShader/BackgroundShader/Element_0_CreditsView/uColor1": "#00050a",
+    "BackgroundShader/BackgroundShader/Element_0_CreditsView/uColor2": "#082835",
+    "BackgroundShader/BackgroundShader/Element_0_CreditsView/uColor3": "#004743",
+    "BackgroundShader/BackgroundShader/Element_0_CreditsView/uNoiseScale": 0.2,
+    "BackgroundShader/BackgroundShader/Element_0_CreditsView/uNoiseSpeed": 0.08,
+    "BackgroundShader/BackgroundShader/Element_0_CreditsView/uScale": 0.5,
+    "BackgroundShader/BackgroundShader/Element_6_LandingScene/uNoiseScale": 0.2,
+    "BackgroundShader/BackgroundShader/Element_6_LandingScene/uNoiseSpeed": 0.06,
+    "BackgroundShader/BackgroundShader/Element_6_LandingScene/uColor1": "#63bfbe",
+    "BackgroundShader/BackgroundShader/Element_6_LandingScene/uColor2": "#b0fcfb",
+    "BackgroundShader/BackgroundShader/Element_6_LandingScene/uColor3": "#27918f",
+    "BackgroundShader/BackgroundShader/Element_6_LandingScene/uColor4": "#beefe7",
+    "BackgroundShader/BackgroundShader/Element_6_LandingScene/uScale": 0.4,
+    "GROUP_LandingScene_group_0_name": "group_0",
+    "GROUP_LandingScene_group_0_sortIndex": 2,
+    "GROUP_LandingScene_group_1_name": "group_1",
+    "GROUP_LandingScene_group_1_sortIndex": 11,
+    "GrassShader/GrassShader/Element_3_LandingScene/uProgress": 0,
+    "GrassShader/GrassShader/Element_3_LandingScene/_txtCaustics": {
+        "compressed": false,
+        "filename": "caustics.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/caustics.jpg"
+    },
+    "GrassShader/GrassShader/Element_3_LandingScene/_txtLightmap": {
+        "compressed": "ktx2",
+        "filename": "rock_lightmap.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/rock_lightmap.jpg",
+        "useCompressed": true
+    },
+    "GrassShader/GrassShader/Element_3_LandingScene/_txtMap": {
+        "compressed": "ktx2",
+        "filename": "rock_color.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/rock_color.jpg",
+        "useCompressed": true
+    },
+    "GrassShader/GrassShader/Element_3_LandingScene/_txtVel": {
+        "compressed": false,
+        "filename": "vel.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/vel.jpg"
+    },
+    "GrassShader/GrassShader/Element_3_LandingScene/_tx_tMap": {
+        "compressed": "ktx2",
+        "filename": "rock_color.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/rock_color.jpg",
+        "useCompressed": true
+    },
+    "GrassShader/GrassShader/Element_3_LandingScene/_tx_tCaustics": {
+        "compressed": false,
+        "filename": "caustics.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/caustics.jpg"
+    },
+    "GrassShader/GrassShader/Element_3_LandingScene/_tx_tLightmap": {
+        "compressed": "ktx2",
+        "filename": "rock_lightmap.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/rock_lightmap.jpg",
+        "useCompressed": true
+    },
+    "GrassShader/GrassShader/Element_3_LandingScene/_tx_tVel": {
+        "compressed": false,
+        "filename": "vel.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/vel.jpg"
+    },
+    "DOFBlurRadialuFarF": [
+        0.1,
+        0.4,
+        0.7
+    ],
+    "DOFBlurRadialuNearF": [
+        0,
+        0.15,
+        0.3
+    ],
+    "DOFBlurRadialuRadius": 4,
+    "Element_0_Hands_shaderVariants_vruSize": 0.5,
+    "Element_0_ParticleScene_shaderVariants_bodyTrackinguSize": 0.4,
+    "Element_0_ParticleScene_shaderVariants_uVRFog_0uFogDist": [
+        30,
+        65
+    ],
+    "Element_0_ParticleScene_shaderVariants_uVRFog_0uVRFogColor": "#b2b0f9",
+    "Element_0_ParticleScene_shaderVariants_uVRFog_1uFogDist": [
+        40,
+        65
+    ],
+    "Element_0_ParticleScene_shaderVariants_uVRFog_1uVRFogColor": "#ffffe1",
+    "Element_0_ParticleScene_shaderVariants_uVRFog_2uFogDist": [
+        40,
+        65
+    ],
+    "Element_0_ParticleScene_shaderVariants_uVRFog_2uVRFogColor": "#ffffe1",
+    "Element_0_ParticleScene_shaderVariants_uVRFog_3uFogDist": [
+        40,
+        65
+    ],
+    "Element_0_ParticleScene_shaderVariants_uVRFog_3uVRFogColor": "#ffffe1",
+    "Element_0_ParticleScene_shaderVariants_uVRFog_4uFogDist": [
+        40,
+        65
+    ],
+    "Element_0_ParticleScene_shaderVariants_uVRFog_4uVRFogColor": "#ffffe1",
+    "Element_0_ParticleScene_shaderVariants_uVRFog_5uFogDist": [
+        40,
+        65
+    ],
+    "Element_0_ParticleScene_shaderVariants_uVRFog_5uVRFogColor": "#ffffe1",
+    "Element_0_ParticleScene_shaderVariants_uVRFog_6uFogDist": [
+        40,
+        65
+    ],
+    "Element_0_ParticleScene_shaderVariants_uVRFog_6uVRFogColor": "#ffffe1",
+    "Element_0_ParticleScene_shaderVariants_uVRFog_7uFogDist": [
+        40,
+        65
+    ],
+    "Element_0_ParticleScene_shaderVariants_vruFogDist": [
+        100,
+        25
+    ],
+    "Element_0_ParticleScene_shaderVariants_vruSize": 0.6,
+    "Element_0_ParticleScene_shaderVariants_vruPerfCutoff": [
+        3,
+        100
+    ],
+    "Element_2_ParticleScene_shaderVariants_vruAlpha": 0.4,
+    "FlowerShader/FlowerShader/Element_1_LandingScene/_tx_tCaustics": {
+        "compressed": false,
+        "filename": "caustics.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/caustics.jpg"
+    },
+    "FlowerShader/FlowerShader/Element_1_LandingScene/_tx_tLightmap": {
+        "compressed": "ktx2",
+        "filename": "flowers_lightmap.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/flowers_lightmap.jpg",
+        "useCompressed": true
+    },
+    "FlowerShader/FlowerShader/Element_1_LandingScene/_tx_tNormal": {
+        "compressed": false,
+        "filename": "flowers_normal.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/flowers_normal.jpg"
+    },
+    "FlowerShader/FlowerShader/Element_1_LandingScene/_tx_tVel": {
+        "compressed": false,
+        "filename": "vel.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/vel.jpg"
+    },
+    "FlowerShader/FlowerShader/Element_1_LandingScene/_txtCaustics": {
+        "compressed": false,
+        "filename": "caustics.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/caustics.jpg"
+    },
+    "FlowerShader/FlowerShader/Element_1_LandingScene/_txtLightmap": {
+        "compressed": "ktx2",
+        "filename": "flowers_lightmap.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/flowers_lightmap.jpg",
+        "useCompressed": true
+    },
+    "FlowerShader/FlowerShader/Element_1_LandingScene/_txtNormal": {
+        "compressed": false,
+        "filename": "flowers_normal.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/flowers_normal.jpg"
+    },
+    "FlowerShader/FlowerShader/Element_1_LandingScene/_txtVel": {
+        "compressed": false,
+        "filename": "vel.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/vel.jpg"
+    },
+    "FlowerShader/FlowerShader/Element_1_LandingScene/uColor1": "#ffffff",
+    "FlowerShader/FlowerShader/Element_1_LandingScene/uFade": 0,
+    "FlowerShader/FlowerShader/Element_1_LandingScene/uProgress": -0.278,
+    "FlowerShader/FlowerShader/Element_1_LandingScene/uSeed": 0.587,
+    "FlowerShader/FlowerShader/Element_1_LandingScene/uShift": 0.368,
+    "FlowerShader/FlowerShader/Element_1_LandingScene/uSpeed": 1.1,
+    "FlowerShader/FlowerShader/Element_1_LandingScene/uStrength": 0.62,
+    "FlowerShader/FlowerShader/Element_5_LandingScene/_tx_tCaustics": {
+        "compressed": false,
+        "filename": "caustics.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/caustics.jpg"
+    },
+    "FlowerShader/FlowerShader/Element_5_LandingScene/_tx_tLightmap": {
+        "compressed": "ktx2",
+        "filename": "flowers_lightmap.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/flowers_lightmap.jpg",
+        "useCompressed": true
+    },
+    "FlowerShader/FlowerShader/Element_5_LandingScene/_tx_tNormal": {
+        "hotreload": true,
+        "src": "assets/images/_scenelayout/empty_normal.png?1695354922753"
+    },
+    "FlowerShader/FlowerShader/Element_5_LandingScene/_tx_tVel": {
+        "compressed": false,
+        "filename": "vel.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/vel.jpg"
+    },
+    "FlowerShader/FlowerShader/Element_5_LandingScene/_txtCaustics": {
+        "compressed": false,
+        "filename": "caustics.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/caustics.jpg"
+    },
+    "FlowerShader/FlowerShader/Element_5_LandingScene/_txtLightmap": {
+        "compressed": "ktx2",
+        "filename": "flowers_lightmap.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/flowers_lightmap.jpg",
+        "useCompressed": true
+    },
+    "FlowerShader/FlowerShader/Element_5_LandingScene/_txtNormal": {
+        "compressed": false,
+        "filename": "empty_normal.png",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/_scenelayout/empty_normal.png"
+    },
+    "FlowerShader/FlowerShader/Element_5_LandingScene/_txtVel": {
+        "compressed": false,
+        "filename": "vel.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/vel.jpg"
+    },
+    "FlowerShader/FlowerShader/Element_5_LandingScene/uBrightness": 1.17,
+    "FlowerShader/FlowerShader/Element_5_LandingScene/uColor1": "#ffd500",
+    "FlowerShader/FlowerShader/Element_5_LandingScene/uColor2": "#fff5b3",
+    "FlowerShader/FlowerShader/Element_5_LandingScene/uColor3": "#ffd129",
+    "FlowerShader/FlowerShader/Element_5_LandingScene/uColor4": "#ffffff",
+    "FlowerShader/FlowerShader/Element_5_LandingScene/uColor5": "#ffd129",
+    "FlowerShader/FlowerShader/Element_5_LandingScene/uColor6": "#ffffff",
+    "FlowerShader/FlowerShader/Element_5_LandingScene/uFade": 0,
+    "FlowerShader/FlowerShader/Element_5_LandingScene/uProgress": -0.29,
+    "FlowerShader/FlowerShader/Element_5_LandingScene/uShift": -0.03,
+    "FlowerShader/FlowerShader/Element_5_LandingScene/uSpeed": 1.1,
+    "FlowerShader/FlowerShader/Element_5_LandingScene/uStrength": 0.35,
+    "FlowerShader/FlowerShader/Element_5_LandingScene/uTimeOffset": 4.505,
+    "HandsParticleShader/HandsParticleShader/P_Element_0_Hands/uColor0": "#2de1fc",
+    "HandsParticleShader/HandsParticleShader/P_Element_0_Hands/uColor1": "#2afc98",
+    "HandsParticleShader/HandsParticleShader/P_Element_0_Hands/uColor2": "#09e85e",
+    "HandsParticleShader/HandsParticleShader/P_Element_0_Hands/uColor3": "#16c172",
+    "HandsParticleShader/HandsParticleShader/P_Element_0_Hands/uSize": 10,
+    "INPUT_Config_0_CreditsView_geometry": {
+        "filename": "",
+        "prefix": "",
+        "relative": "World.QUAD",
+        "src": ""
+    },
+    "INPUT_Config_0_CreditsView_depthTest": true,
+    "INPUT_Config_0_CreditsView_depthWrite": false,
+    "INPUT_Config_0_CreditsView_name": "sky",
+    "INPUT_Config_0_CreditsView_sortIndex": 1,
+    "INPUT_Config_0_CreditsView_shader": "BackgroundShader",
+    "INPUT_Config_0_CreditsView_renderOrder": 1,
+    "INPUT_Config_0_Hands_custom": "Proton",
+    "INPUT_Config_0_Hands_blending": "shader_normal_blending",
+    "INPUT_Config_0_Hands_depthWrite": false,
+    "INPUT_Config_0_Hands_name": "particles",
+    "INPUT_Config_0_Hands_sortIndex": 0,
+    "INPUT_Config_0_Hands_renderOrder": 0,
+    "INPUT_Config_0_Hands_transparent": true,
+    "INPUT_Config_0_ImageTrain_transparent": true,
+    "INPUT_Config_0_ImageTrain_depthTest": true,
+    "INPUT_Config_0_ImageTrain_depthWrite": true,
+    "INPUT_Config_0_ImageTrain_name": "layer_0",
+    "INPUT_Config_0_ImageTrain_renderOrder": 0,
+    "INPUT_Config_0_ImageTrain_shader": "ImageTrainShader",
+    "INPUT_Config_0_ImageTrain_sortIndex": 0,
+    "INPUT_Config_0_LandingScene_name": "layer_0",
+    "INPUT_Config_0_LandingScene_renderOrder": 0,
+    "INPUT_Config_0_LandingScene_sortIndex": 0,
+    "INPUT_Config_0_ParticleScene_transparent": false,
+    "INPUT_Config_0_ParticleScene_visible": true,
+    "INPUT_Config_0_ParticleScene_castShadow": true,
+    "INPUT_Config_0_ParticleScene_custom": "Proton",
+    "INPUT_Config_0_ParticleScene_name": "particles",
+    "INPUT_Config_0_ParticleScene_renderOrder": 1,
+    "INPUT_Config_0_ParticleScene_receiveShadow": true,
+    "INPUT_Config_0_ParticleScene_shader": "",
+    "INPUT_Config_0_ParticleScene_sortIndex": 1,
+    "INPUT_Config_0_ParticleSky_animates": false,
+    "INPUT_Config_0_ParticleSky_geometry": {
+        "filename": "",
+        "prefix": "",
+        "relative": "World.SPHERE",
+        "src": ""
+    },
+    "INPUT_Config_0_ParticleSky_name": "sphere",
+    "INPUT_Config_0_ParticleSky_sortIndex": 0,
+    "INPUT_Config_0_ParticleSky_shader": "SkyShader",
+    "INPUT_Config_0_ParticleSky_side": "shader_back_side",
+    "INPUT_Config_0_ParticleSky_renderOrder": 0,
+    "INPUT_Config_0_ParticleSky_visible": true,
+    "INPUT_Config_0_RenderCube_geometry": {
+        "filename": "",
+        "prefix": "",
+        "relative": "World.BOX",
+        "src": ""
+    },
+    "INPUT_Config_0_RenderCube_name": "layer_0",
+    "INPUT_Config_0_RenderCube_renderOrder": 0,
+    "INPUT_Config_0_RenderCube_shader": "RenderCubeShader",
+    "INPUT_Config_0_RenderCube_sortIndex": 0,
+    "INPUT_Config_0_TheFieldView_name": "video",
+    "INPUT_Config_0_TheFieldView_geometry": {
+        "filename": "",
+        "prefix": "",
+        "relative": "World.QUAD",
+        "src": ""
+    },
+    "INPUT_Config_0_TheFieldView_renderOrder": 0,
+    "INPUT_Config_0_TheFieldView_shader": "VideoCoverShader",
+    "INPUT_Config_0_TheFieldView_sortIndex": 0,
+    "INPUT_Config_0_mousefluid_custom": "FluidLayer",
+    "INPUT_Config_0_mousefluid_name": "fluid",
+    "INPUT_Config_0_mousefluid_renderOrder": 0,
+    "INPUT_Config_0_mousefluid_sortIndex": 0,
+    "INPUT_Config_0_scene0_ImageConveyor_geometry": {
+        "filename": "",
+        "prefix": "",
+        "relative": "World.PLANE",
+        "src": ""
+    },
+    "INPUT_Config_0_scene0_ImageConveyor_name": "layer_0",
+    "INPUT_Config_0_scene0_ImageConveyor_sortIndex": 0,
+    "INPUT_Config_0_scene0_ImageConveyor_shader": "ImageTrainShader",
+    "INPUT_Config_0_scene0_ImageConveyor_renderOrder": 0,
+    "INPUT_Config_0_scene1_ImageConveyor_geometry": {
+        "filename": "",
+        "prefix": "",
+        "relative": "World.PLANE",
+        "src": ""
+    },
+    "INPUT_Config_0_scene1_ImageConveyor_name": "layer_0",
+    "INPUT_Config_0_scene1_ImageConveyor_sortIndex": 0,
+    "INPUT_Config_0_scene1_ImageConveyor_shader": "ImageTrainShader",
+    "INPUT_Config_0_scene1_ImageConveyor_renderOrder": 0,
+    "INPUT_Config_0_scene1_ImageConveyor_transparent": false,
+    "INPUT_Config_0_scene2_ImageConveyor_geometry": {
+        "filename": "",
+        "prefix": "",
+        "relative": "World.PLANE",
+        "src": ""
+    },
+    "INPUT_Config_0_scene2_ImageConveyor_name": "layer_0",
+    "INPUT_Config_0_scene2_ImageConveyor_sortIndex": 0,
+    "INPUT_Config_0_scene2_ImageConveyor_shader": "ImageTrainShader",
+    "INPUT_Config_0_scene2_ImageConveyor_renderOrder": 0,
+    "INPUT_Config_0_scene3_ImageConveyor_geometry": {
+        "filename": "",
+        "prefix": "",
+        "relative": "World.PLANE",
+        "src": ""
+    },
+    "INPUT_Config_0_scene3_ImageConveyor_name": "layer_0",
+    "INPUT_Config_0_scene3_ImageConveyor_sortIndex": 0,
+    "INPUT_Config_0_scene3_ImageConveyor_shader": "ImageTrainShader",
+    "INPUT_Config_0_scene3_ImageConveyor_renderOrder": 0,
+    "INPUT_Config_14_LandingScene_custom": "Text3D",
+    "INPUT_Config_14_LandingScene_name": "installcta",
+    "INPUT_Config_14_LandingScene_renderOrder": 11,
+    "INPUT_Config_14_LandingScene_sortIndex": 11,
+    "INPUT_Config_10_LandingScene_transparent": true,
+    "INPUT_Config_10_LandingScene_blending": "shader_normal_blending",
+    "INPUT_Config_10_LandingScene_depthTest": true,
+    "INPUT_Config_10_LandingScene_depthWrite": true,
+    "INPUT_Config_10_LandingScene_geometry": {
+        "filename": "text_horizons.bin",
+        "prefix": "",
+        "relative": "landing",
+        "src": "landing/text_horizons.bin"
+    },
+    "INPUT_Config_10_LandingScene_name": "text2",
+    "INPUT_Config_10_LandingScene_renderOrder": 4,
+    "INPUT_Config_10_LandingScene_shader": "LandingTextShader",
+    "INPUT_Config_10_LandingScene_sortIndex": 4,
+    "INPUT_Config_10_LandingScene_visible": false,
+    "INPUT_Config_10_ParticleScene_custom": "ImageConveyor",
+    "INPUT_Config_10_ParticleScene_name": "images",
+    "INPUT_Config_10_ParticleScene_sortIndex": 7,
+    "INPUT_Config_10_ParticleScene_renderOrder": 7,
+    "INPUT_Config_10_ParticleScene_visible": false,
+    "INPUT_Config_11_LandingScene_custom": "LandingAnimations",
+    "INPUT_Config_11_LandingScene_name": "animations",
+    "INPUT_Config_11_LandingScene_renderOrder": 0,
+    "INPUT_Config_11_LandingScene_sortIndex": 0,
+    "INPUT_Config_11_ParticleScene_name": "ceiling",
+    "INPUT_Config_11_ParticleScene_sortIndex": 9,
+    "INPUT_Config_11_ParticleScene_renderOrder": 9,
+    "INPUT_Config_12_LandingScene_name": "layer_12",
+    "INPUT_Config_12_LandingScene_renderOrder": 10,
+    "INPUT_Config_12_LandingScene_sortIndex": 10,
+    "INPUT_Config_13_LandingScene_transparent": false,
+    "INPUT_Config_13_LandingScene_visible": false,
+    "INPUT_Config_13_LandingScene_custom": "Text3D",
+    "INPUT_Config_13_LandingScene_name": "vrcta",
+    "INPUT_Config_13_LandingScene_renderOrder": 6,
+    "INPUT_Config_13_LandingScene_sortIndex": 6,
+    "INPUT_Config_1_CreditsView_custom": "GazeCamera",
+    "INPUT_Config_1_CreditsView_name": "camera",
+    "INPUT_Config_1_CreditsView_sortIndex": 0,
+    "INPUT_Config_1_CreditsView_renderOrder": 0,
+    "INPUT_Config_1_ImageTrain_transparent": true,
+    "INPUT_Config_1_ImageTrain_name": "layer_1",
+    "INPUT_Config_1_ImageTrain_renderOrder": 1,
+    "INPUT_Config_1_ImageTrain_shader": "ImageTrainShader",
+    "INPUT_Config_1_ImageTrain_sortIndex": 1,
+    "INPUT_Config_1_LandingScene_name": "flowers",
+    "INPUT_Config_1_LandingScene_geometry": {
+        "filename": "flowers.bin",
+        "prefix": "",
+        "relative": "landing",
+        "src": "landing/flowers.bin"
+    },
+    "INPUT_Config_1_LandingScene_parent": "group_0",
+    "INPUT_Config_1_LandingScene_renderOrder": 2.33,
+    "INPUT_Config_1_LandingScene_shader": "FlowerShader",
+    "INPUT_Config_1_LandingScene_side": "shader_double_side",
+    "INPUT_Config_1_LandingScene_sortIndex": 1,
+    "INPUT_Config_1_LandingScene_transparent": false,
+    "INPUT_Config_1_ParticleScene_visible": true,
+    "INPUT_Config_1_ParticleScene_custom": "ParticleSky",
+    "INPUT_Config_1_ParticleScene_depthTest": true,
+    "INPUT_Config_1_ParticleScene_depthWrite": true,
+    "INPUT_Config_1_ParticleScene_geometry": {
+        "filename": "",
+        "prefix": "",
+        "relative": "World.SPHERE",
+        "src": ""
+    },
+    "INPUT_Config_1_ParticleScene_name": "sky",
+    "INPUT_Config_1_ParticleScene_renderOrder": 2,
+    "INPUT_Config_1_ParticleScene_sortIndex": 2,
+    "INPUT_Config_1_ParticleSky_custom": "CloudFog",
+    "INPUT_Config_1_ParticleSky_name": "cloudfog",
+    "INPUT_Config_1_ParticleSky_sortIndex": 1,
+    "INPUT_Config_1_ParticleSky_script": "",
+    "INPUT_Config_1_ParticleSky_renderOrder": 1,
+    "INPUT_Config_1_ParticleSky_visible": false,
+    "INPUT_Config_1_TheFieldView_name": "camera",
+    "INPUT_Config_1_TheFieldView_custom": "GazeCamera",
+    "INPUT_Config_1_TheFieldView_renderOrder": 1,
+    "INPUT_Config_1_TheFieldView_sortIndex": 1,
+    "INPUT_Config_1_mousefluid_custom": "HandFluid",
+    "INPUT_Config_1_mousefluid_name": "hands",
+    "INPUT_Config_1_mousefluid_renderOrder": 1,
+    "INPUT_Config_1_mousefluid_sortIndex": 1,
+    "INPUT_Config_1_scene0_ImageConveyor_name": "layer_1",
+    "INPUT_Config_1_scene0_ImageConveyor_sortIndex": 1,
+    "INPUT_Config_1_scene0_ImageConveyor_shader": "ImageTrainShader",
+    "INPUT_Config_1_scene0_ImageConveyor_renderOrder": 1,
+    "INPUT_Config_1_scene1_ImageConveyor_custom": "",
+    "INPUT_Config_1_scene1_ImageConveyor_name": "layer_1",
+    "INPUT_Config_1_scene1_ImageConveyor_sortIndex": 0,
+    "INPUT_Config_1_scene1_ImageConveyor_shader": "ImageTrainShader",
+    "INPUT_Config_1_scene1_ImageConveyor_renderOrder": 0,
+    "INPUT_Config_2_CreditsView_geometry": {
+        "filename": "",
+        "prefix": "",
+        "relative": "World.QUAD",
+        "src": ""
+    },
+    "INPUT_Config_2_CreditsView_depthTest": true,
+    "INPUT_Config_2_CreditsView_depthWrite": false,
+    "INPUT_Config_2_CreditsView_name": "layer_2",
+    "INPUT_Config_2_CreditsView_sortIndex": 2,
+    "INPUT_Config_2_CreditsView_renderOrder": 2,
+    "INPUT_Config_2_LandingScene_name": "rock",
+    "INPUT_Config_2_LandingScene_geometry": {
+        "filename": "rock.bin",
+        "prefix": "",
+        "relative": "assets/geometry/landing",
+        "src": "assets/geometry/landing/rock.bin"
+    },
+    "INPUT_Config_2_LandingScene_parent": "group_0",
+    "INPUT_Config_2_LandingScene_renderOrder": 2.66,
+    "INPUT_Config_2_LandingScene_shader": "RockShader",
+    "INPUT_Config_2_LandingScene_sortIndex": 2,
+    "INPUT_Config_2_LandingScene_visible": false,
+    "INPUT_Config_2_ParticleScene_visible": true,
+    "INPUT_Config_2_ParticleScene_custom": "LightVolume",
+    "INPUT_Config_2_ParticleScene_name": "lightvolume",
+    "INPUT_Config_2_ParticleScene_renderOrder": 3,
+    "INPUT_Config_2_ParticleScene_script": "LightVolumeOverrides",
+    "INPUT_Config_2_ParticleScene_sortIndex": 3,
+    "INPUT_Config_2_ParticleSky_custom": "",
+    "INPUT_Config_2_ParticleSky_name": "camera",
+    "INPUT_Config_2_ParticleSky_sortIndex": 1,
+    "INPUT_Config_2_ParticleSky_script": "",
+    "INPUT_Config_2_ParticleSky_renderOrder": 1,
+    "INPUT_Config_2_ParticleSky_visible": false,
+    "INPUT_Config_2_scene0_ImageConveyor_name": "layer_2",
+    "INPUT_Config_2_scene0_ImageConveyor_sortIndex": 2,
+    "INPUT_Config_2_scene0_ImageConveyor_shader": "ImageTrainShader",
+    "INPUT_Config_2_scene0_ImageConveyor_renderOrder": 2,
+    "INPUT_Config_3_CreditsView_name": "layer_3",
+    "INPUT_Config_3_CreditsView_sortIndex": 2,
+    "INPUT_Config_3_CreditsView_renderOrder": 2,
+    "INPUT_Config_3_LandingScene_name": "grass",
+    "INPUT_Config_3_LandingScene_geometry": {
+        "filename": "grass_merged.bin",
+        "prefix": "",
+        "relative": "landing",
+        "src": "landing/grass_merged.bin"
+    },
+    "INPUT_Config_3_LandingScene_parent": "group_0",
+    "INPUT_Config_3_LandingScene_renderOrder": 2.99,
+    "INPUT_Config_3_LandingScene_shader": "GrassShader",
+    "INPUT_Config_3_LandingScene_side": "shader_double_side",
+    "INPUT_Config_3_LandingScene_sortIndex": 3,
+    "INPUT_Config_3_LandingScene_visible": true,
+    "INPUT_Config_3_ParticleScene_name": "layer_3",
+    "INPUT_Config_3_ParticleScene_renderOrder": 3,
+    "INPUT_Config_3_ParticleScene_sortIndex": 3,
+    "INPUT_Config_3_ParticleSky_blending": "shader_additive_blending",
+    "INPUT_Config_3_ParticleSky_geometry": {
+        "filename": "",
+        "prefix": "",
+        "relative": "World.PLANE_HI",
+        "src": ""
+    },
+    "INPUT_Config_3_ParticleSky_depthTest": false,
+    "INPUT_Config_3_ParticleSky_depthWrite": false,
+    "INPUT_Config_3_ParticleSky_name": "ceiling",
+    "INPUT_Config_3_ParticleSky_sortIndex": 2,
+    "INPUT_Config_3_ParticleSky_shader": "CeilingShader",
+    "INPUT_Config_3_ParticleSky_renderOrder": 2,
+    "INPUT_Config_3_ParticleSky_transparent": true,
+    "INPUT_Config_3_ParticleSky_visible": true,
+    "INPUT_Config_4_LandingScene_name": "tubes",
+    "INPUT_Config_4_LandingScene_renderOrder": 3,
+    "INPUT_Config_4_LandingScene_sortIndex": 3,
+    "INPUT_Config_4_ParticleScene_custom": "ConveyorBelt",
+    "INPUT_Config_4_ParticleScene_name": "conveyor",
+    "INPUT_Config_4_ParticleScene_renderOrder": 0,
+    "INPUT_Config_4_ParticleScene_sortIndex": 0,
+    "INPUT_Config_5_LandingScene_name": "tubes",
+    "INPUT_Config_5_LandingScene_geometry": {
+        "filename": "tubes.bin",
+        "prefix": "",
+        "relative": "landing",
+        "src": "landing/tubes.bin"
+    },
+    "INPUT_Config_5_LandingScene_parent": "group_0",
+    "INPUT_Config_5_LandingScene_renderOrder": 2,
+    "INPUT_Config_5_LandingScene_shader": "FlowerShader",
+    "INPUT_Config_5_LandingScene_sortIndex": 0,
+    "INPUT_Config_5_ParticleScene_transparent": true,
+    "INPUT_Config_5_ParticleScene_visible": false,
+    "INPUT_Config_5_ParticleScene_blending": "shader_additive_blending",
+    "INPUT_Config_5_ParticleScene_depthTest": false,
+    "INPUT_Config_5_ParticleScene_depthWrite": false,
+    "INPUT_Config_5_ParticleScene_geometry": {
+        "filename": "",
+        "prefix": "",
+        "relative": "World.QUAD",
+        "src": ""
+    },
+    "INPUT_Config_5_ParticleScene_name": "flares",
+    "INPUT_Config_5_ParticleScene_renderOrder": 4,
+    "INPUT_Config_5_ParticleScene_shader": "FlaresShader",
+    "INPUT_Config_5_ParticleScene_sortIndex": 4,
+    "INPUT_Config_6_LandingScene_name": "sky",
+    "INPUT_Config_6_LandingScene_depthWrite": false,
+    "INPUT_Config_6_LandingScene_geometry": {
+        "filename": "",
+        "prefix": "",
+        "relative": "World.QUAD",
+        "src": ""
+    },
+    "INPUT_Config_6_LandingScene_renderOrder": 1,
+    "INPUT_Config_6_LandingScene_shader": "BackgroundShader",
+    "INPUT_Config_6_LandingScene_sortIndex": 1,
+    "INPUT_Config_6_LandingScene_visible": true,
+    "INPUT_Config_6_ParticleScene_custom": "GazeCamera",
+    "INPUT_Config_6_ParticleScene_name": "camera",
+    "INPUT_Config_6_ParticleScene_renderOrder": 5,
+    "INPUT_Config_6_ParticleScene_script": "FaceCamera",
+    "INPUT_Config_6_ParticleScene_sortIndex": 5,
+    "INPUT_Config_7_LandingScene_name": "layer_7",
+    "INPUT_Config_7_LandingScene_parent": "group_0",
+    "INPUT_Config_7_LandingScene_renderOrder": 1.99,
+    "INPUT_Config_7_LandingScene_sortIndex": 1,
+    "INPUT_Config_7_ParticleScene_visible": false,
+    "INPUT_Config_7_ParticleScene_custom": "Proton",
+    "INPUT_Config_7_ParticleScene_geometry": {
+        "filename": "billboard_farming-1024.bin",
+        "relative": "",
+        "src": "billboard_farming-1024.bin"
+    },
+    "INPUT_Config_7_ParticleScene_name": "billboard_farming",
+    "INPUT_Config_7_ParticleScene_renderOrder": 6,
+    "INPUT_Config_7_ParticleScene_script": "",
+    "INPUT_Config_7_ParticleScene_sortIndex": 6,
+    "INPUT_Config_8_LandingScene_name": "camera",
+    "INPUT_Config_8_LandingScene_custom": "GazeCamera",
+    "INPUT_Config_8_LandingScene_renderOrder": 3,
+    "INPUT_Config_8_LandingScene_sortIndex": 3,
+    "INPUT_Config_8_ParticleScene_custom": "ImageTrain",
+    "INPUT_Config_8_ParticleScene_name": "images",
+    "INPUT_Config_8_ParticleScene_renderOrder": 7,
+    "INPUT_Config_8_ParticleScene_sortIndex": 7,
+    "INPUT_Config_9_LandingScene_name": "text1",
+    "INPUT_Config_9_LandingScene_blending": "shader_normal_blending",
+    "INPUT_Config_9_LandingScene_depthWrite": true,
+    "INPUT_Config_9_LandingScene_depthTest": true,
+    "INPUT_Config_9_LandingScene_geometry": {
+        "filename": "text_sustainable.bin",
+        "prefix": "",
+        "relative": "landing",
+        "src": "landing/text_sustainable.bin"
+    },
+    "INPUT_Config_9_LandingScene_renderOrder": 5,
+    "INPUT_Config_9_LandingScene_shader": "LandingTextShader",
+    "INPUT_Config_9_LandingScene_sortIndex": 5,
+    "INPUT_Config_9_LandingScene_transparent": true,
+    "INPUT_Config_9_LandingScene_visible": false,
+    "INPUT_Config_9_ParticleScene_custom": "ShadowLight",
+    "INPUT_Config_9_ParticleScene_name": "shadowlight",
+    "INPUT_Config_9_ParticleScene_renderOrder": 6,
+    "INPUT_Config_9_ParticleScene_sortIndex": 6,
+    "INPUT_Conveyor Belt Controller_Belt Speed": 0.06,
+    "INPUT_Conveyor Belt Controller_Switch scenes": "1",
+    "INPUT_Conveyor Belt Controller_Scrub Conveyor": 0.105,
+    "INPUT_Conveyor Belt Controller_Set audio time (sec)": "51",
+    "INPUT_Conveyor Belt Scene In/Out (sec)_scene4": "[210,280]",
+    "INPUT_Conveyor Belt Scene In/Out (sec)_scene5": "[280,320]",
+    "INPUT_Conveyor Belt Scene In/Out (sec)_scene6": "[250,300]",
+    "INPUT_Conveyor Belt Scene In/Out (sec)_scene7": "[280,320]",
+    "INPUT_Conveyor Belt Scene In/Out (sec)_scene0": "[0,95]",
+    "INPUT_Conveyor Belt Scene In/Out (sec)_scene1": "[95,120]",
+    "INPUT_Conveyor Belt Scene In/Out (sec)_scene2": "[120,170]",
+    "INPUT_Conveyor Belt Scene In/Out (sec)_scene3": "[170,210]",
+    "INPUT_Conveyor Belt Scene Length (ms)_scene0": "45000",
+    "INPUT_Conveyor Belt Scene Length (ms)_scene1": "15000",
+    "INPUT_Conveyor Belt Scene Length (ms)_scene2": "40000",
+    "INPUT_Conveyor Belt Scene Length (ms)_scene3": 25000,
+    "INPUT_Conveyor Belt Scene Length (ms)_scene4": "35000",
+    "INPUT_Conveyor Belt Scene Length (ms)_scene5": "6000",
+    "INPUT_Conveyor Belt Scene Length (ms)_scene6": "6000",
+    "INPUT_CloudFogParticleSky_width": [
+        -5,
+        5
+    ],
+    "INPUT_CloudFogParticleSky_alpha": 1,
+    "INPUT_CloudFogParticleSky_cullDistance": "999",
+    "INPUT_CloudFogParticleSky_depth": [
+        0,
+        20
+    ],
+    "INPUT_CloudFogParticleSky_fadeDist": "[2,6]",
+    "INPUT_CloudFogParticleSky_height": "[0,1]",
+    "INPUT_CloudFogParticleSky_noise": "0",
+    "INPUT_CloudFogParticleSky_planes": "50",
+    "INPUT_CloudFogParticleSky_scale": "4",
+    "INPUT_CloudFogParticleSky_speed": "1",
+    "INPUT_Bounding Box Offsets_scene4": "[0,0,50]",
+    "INPUT_Bounding Box Offsets_scene5": "[0,0,50]",
+    "INPUT_Bounding Box Offsets_scene6": "[0,0,150]",
+    "INPUT_Bounding Box Offsets_scene7": "[0,0,50]",
+    "INPUT_Bounding Box Offsets_scene0": "[0,0,0]",
+    "INPUT_Bounding Box Offsets_scene1": "[0,0,10]",
+    "INPUT_Bounding Box Offsets_scene2": "[0,0,60]",
+    "INPUT_Bounding Box Offsets_scene3": "[0,0,50]",
+    "INPUT_Element_0_mousefluidfluid_velocity": "0.98",
+    "INPUT_Element_0_mousefluidfluid_curl": "3",
+    "INPUT_Element_0_mousefluidfluid_density": "0.97",
+    "INPUT_Element_0_mousefluidfluid_defaultRadius": "25",
+    "INPUT_Element_0_mousefluidfluid_dyeSize": "512",
+    "INPUT_Element_0_mousefluidfluid_iterations": "5",
+    "INPUT_Element_0_mousefluidfluid_pressure": "0.9",
+    "INPUT_Element_0_mousefluidfluid_simSize": "256",
+    "INPUT_Element_0_mousefluidmousefluid_scale": "1",
+    "INPUT_Element_13_LandingScene_text3d_data": "{\"font\":\"Manrope-SemiBold\",\"size\":0.05,\"lineHeight\":1,\"align\":\"center\",\"shader\":\"VRCTAShader\",\"width\":50}",
+    "INPUT_Element_13_LandingScene_text3d_fontStyle": "font: Manrope-SemiBold\nsize: 0.05\nlineHeight: 1\nalign: center\nshader: VRCTAShader\n\nwidth: 50",
+    "INPUT_Element_13_LandingScene_text3d_text": "BRING YOUR HANDS TOGETHER TO BEGIN",
+    "INPUT_Element_14_LandingScene_text3d_data": "{\"font\":\"Manrope-SemiBold\",\"size\":0.05,\"lineHeight\":1,\"align\":\"center\",\"shader\":\"VRCTAShader\",\"width\":50}",
+    "INPUT_Element_14_LandingScene_text3d_fontStyle": "font: Manrope-SemiBold\nsize: 0.05\nlineHeight: 1\nalign: center\nshader: VRCTAShader\n\nwidth: 50",
+    "INPUT_Element_14_LandingScene_text3d_text": "BRING YOUR HANDS TOGETHER TO BEGIN",
+    "INPUT_HandsParticles_colors_color0": "#72eff8",
+    "INPUT_HandsParticles_colors_color1": "#72aefd",
+    "INPUT_HandsParticles_colors_color2": "#8af5d1",
+    "INPUT_HandsParticles_colors_color3": "#6ae1fb",
+    "INPUT_HandsParticles_colors_triggerColor": "#fffedb",
+    "INPUT_Light_Element_2_ParticleScene_layers": "7",
+    "INPUT_Scene Point Sizes_scene4": "45",
+    "INPUT_Scene Point Sizes_scene5": "40",
+    "INPUT_Scene Point Sizes_scene6": 35,
+    "INPUT_Scene Point Sizes_scene7": "25",
+    "INPUT_Scene Point Sizes_scene0": "35",
+    "INPUT_Scene Point Sizes_scene1": "40",
+    "INPUT_Scene Point Sizes_scene2": "40",
+    "INPUT_Scene Point Sizes_scene3": "40",
+    "INPUT_Scene VR Transition In/Out (ms)_scene0": "[800,3000]",
+    "INPUT_Scene VR Transition In/Out (ms)_scene1": "[800,3000]",
+    "INPUT_Scene VR Transition In/Out (ms)_scene2": "[800,3000]",
+    "INPUT_Scene VR Transition In/Out (ms)_scene3": "[800,3000]",
+    "INPUT_Scene VR Transition In/Out (ms)_scene4": "[800,3000]",
+    "INPUT_Scene VR Transition In/Out (ms)_scene5": "[800,3000]",
+    "INPUT_Scene VR Transition In/Out (ms)_scene6": "[800,3000]",
+    "INPUT_P_Element_0_Hands_config_class": "HandsParticles",
+    "INPUT_P_Element_0_Hands_config_depth": "[-1,1]",
+    "INPUT_P_Element_0_Hands_config_height": "[-1,1]",
+    "INPUT_P_Element_0_Hands_config_particleCount": "Tests.handParticleCount()",
+    "INPUT_P_Element_0_Hands_config_shader": "HandsParticleShader",
+    "INPUT_P_Element_0_Hands_config_type": "lifecycle",
+    "INPUT_P_Element_0_Hands_config_uniforms": "uSize: 1",
+    "INPUT_P_Element_0_Hands_config_width": "[-1,1]",
+    "INPUT_P_Element_0_Hands_behavior_codeCount": 1,
+    "INPUT_P_Element_0_Hands_behavior_data": "[\"code_1\"]",
+    "INPUT_P_Element_0_Hands_behavior_uniforms": "tVelocity: T\nuVelocity: 1",
+    "INPUT_P_Element_0_Handscode_1_code": "#require(curl.glsl)\n\nvec3 curl = curlNoise(pos * uCurlNoiseScale*0.1 + (time * uCurlTimeScale * 0.1));\npos += curl * uCurlNoiseSpeed * 0.01 * HZ;\n\nvec3 velocity = texture2D(tVelocity, vUv).xyz;\npos += velocity * 0.01 * uVelocity * HZ;",
+    "INPUT_P_Element_0_Handscode_1_name": "Curl Noise",
+    "INPUT_P_Element_0_Handscode_1_preset": "curl",
+    "INPUT_P_Element_0_Handscode_1_uniforms": "\n        uCurlNoiseScale: 1\n        uCurlTimeScale: 0\n        uCurlNoiseSpeed: 0\n        ",
+    "INPUT_P_Element_0_ParticleScene_behavior_uniforms": "tPointCloudAlt: T\nuTrueCount: 0\nuBeltSpeed: 0\nuInit: 1\nuOffsets: [0.0, 0.0]\nuBoxOffsetFrom: [0.0, 0.0, 0.0]\nuBoxOffsetTo: [0.0, 0.0, 0.0]\nuCutoffs: [0.0, 0.0]\nuCurlNoiseScale2: 1\nuCurlTimeScale2: 1\nuCurlNoiseSpeed2: 1\nuCurlNoiseScale0: 1\nuCurlTimeScale0: 1\nuCurlNoiseSpeed0: 1\nuBreakDistance: 20\nuVRTransition: 0\nuLeftHand: [0, 0, 0]\nuRightHand: [0, 0, 0]\nuMouse: [0, 0, 0]\nuRepulseStrength: 0.5",
+    "INPUT_P_Element_0_ParticleScene_behavior_codeCount": 3,
+    "INPUT_P_Element_0_ParticleScene_behavior_data": "[\"code_1\",\"code_2\",\"code_3\"]",
+    "INPUT_P_Element_0_ParticleScene_config_class": "ParticleManager",
+    "INPUT_P_Element_0_ParticleScene_config_depth": "[-1,1]",
+    "INPUT_P_Element_0_ParticleScene_config_height": "[-1,1]",
+    "INPUT_P_Element_0_ParticleScene_config_shader": "SceneParticleShader",
+    "INPUT_P_Element_0_ParticleScene_config_particleCount": "Tests.particleCount()",
+    "INPUT_P_Element_0_ParticleScene_config_width": "[-1,1]",
+    "INPUT_P_Element_0_ParticleScene_config_uniforms": "tPointColor: T\ntBG: T\ntMap: T\nuSize: 1\nuFogDist: [10, 20]\nuLightColor: #ffffff\nuLightRadius: 10\nuVRFogColor: #ffffff\nuTransition: 0\nuPerfCutoff: [10, 50]",
+    "INPUT_P_Element_0_ParticleScenecode_3_uniforms": "\n        uProjMatrix: Cmat4\n        uProjNormalMatrix: Cmat4\n        uModelMatrix: Cmat4\n        tFluidMask: Csampler2D\n        tFluid: Csampler2D\n        uMouseStrength: 1\n        uCameraPos: [0, 0, 0]\n        ",
+    "INPUT_P_Element_0_ParticleScenecode_3_code": "#require(glscreenprojection.glsl)\n\nfloat strength = 1.0;\n#test Tests.bodyTracking()\nstrength = crange(length(uCameraPos - pos), 2.0, 5.0, 0.0, 1.0);\n#endtest\n\n#test Tests.mouseFluid()\nvec3 mpos = vec3(uModelMatrix * vec4(pos, 1.0));\nvec2 screenUV = getProjection(mpos, uProjMatrix);\nvec3 flow = vec3(texture2D(tFluid, screenUV).xy, 0.0);\napplyNormal(flow, uProjNormalMatrix);\npos += flow * strength * 0.0001 * HZ * uMouseStrength * texture2D(tFluidMask, screenUV).r;\n#endtest",
+    "INPUT_P_Element_0_ParticleScenecode_3_name": "Mouse Fluid",
+    "INPUT_P_Element_0_ParticleScenecode_3_preset": "fluid",
+    "INPUT_P_Element_0_ParticleScenecode_1_uniforms": "\n        tPointCloud: Csampler2D\n        ",
+    "INPUT_P_Element_0_ParticleScenecode_1_code": "vec3 pointShapeTo = texture2D(tPointCloud, uv).xyz;\nvec3 pointShapeFrom = texture2D(tPointCloudAlt, uv).xyz;\n\nfloat locked = 1.0;\n\n\n#test !Tests.useConveyorBelt()\nif (uVRTransition > 0.0) {\n    if (uVRTransition < 1.0) {\n        locked = rangeTransition(1.0 - uVRTransition, cameraDist / 100.0, 0.05);\n    } else {\n        locked = rangeTransition(uVRTransition - 1.0, cameraDist / 100.0, 0.05);\n    }\n}\n#endtest\n\nvec3 target = (locked > 0.5)\n    ? (uVRTransition > 1.) \n        ? pointShapeTo \n        : pointShapeFrom\n    : pos;\n\n\n#test Tests.useConveyorBelt()\nfloat x = floor(uv.x * fSize);\nfloat y = floor(uv.y * fSize);\nfloat index = y * fSize + x;\n\n// moved to js\nfloat cutoff = uCutoffs.x;\n// cutoff *= uMaxCount;\ncutoff *= uTrueCount;\n\nif (index < cutoff && pointShapeFrom.z + uOffsets.x > 12.) {\n// if (index < cutoff) {\n    if (data < 0.5) {\n        pos = pointShapeTo;\n        pos.z -= uOffsets.y - uOffsets.x;\n    }\n    target = pointShapeTo;\n    target.z -= uOffsets.y - uOffsets.x;\n} else {\n    target = pointShapeFrom;\n    target.z -= -uOffsets.x;\n}\n\n// if (cameraDist < uBreakDistance)\n    // locked = 0.0;\n\nif (locked < 0.5 && pointShapeFrom.z + uOffsets.x > 0.) {\n    target = pos;\n}\n\n// 1 if transitioned already, 0 if not\ndata = (index < cutoff && pointShapeFrom.z + uOffsets.x > 0.) ? 1. : 0.;\n// data = (index < cutoff) ? 1. : 0.;\n\n#endtest\n\n// vec3 repulseDirection = uMouse - pos;\n// vec3 normalizedDir = normalize(repulseDirection);\n// float distance = length(repulseDirection);\n// float magnitude = crange(distance, 0.0, 3.0, 1.0, 0.0) * uRepulseStrength;\n// // pos += normalizedDir * -magnitude;\n\n// repulseDirection = uLeftHand - pos;\n// normalizedDir = normalize(repulseDirection);\n// distance = length(repulseDirection);\n// magnitude = crange(distance, 0.0, 3.0, 1.0, 0.0) * uRepulseStrength;\n// // pos += normalizedDir * -magnitude;\n\n// repulseDirection = uRightHand - pos;\n// normalizedDir = normalize(repulseDirection);\n// distance = length(repulseDirection);\n// magnitude = crange(distance, 0.0, 3.0, 1.0, 0.0) * uRepulseStrength;\n// pos += normalizedDir * -magnitude;",
+    "INPUT_P_Element_0_ParticleScenecode_1_name": "Point Cloud",
+    "INPUT_P_Element_0_ParticleScenecode_1_preset": "pointcloud",
+    "INPUT_P_Element_0_ParticleScenecode_2_uniforms": "\n        uCurlNoiseScale: 1\n        uCurlTimeScale: 0\n        uCurlNoiseSpeed: 0\n        ",
+    "INPUT_P_Element_0_ParticleScenecode_2_code": "#require(curl.glsl)\n\n#test !Tests.useConveyorBelt()\nif (locked > 0.5) {\n    vec3 curl = curlNoise(pos * uCurlNoiseScale * 0.1 + (time * uCurlTimeScale * 0.1));\n    target += curl * uCurlNoiseSpeed * 0.01 * HZ;\n} else {\n    vec3 curl = curlNoise(pos * uCurlNoiseScale2 * 0.1 + (time * uCurlTimeScale2 * 0.1));\n    pos += curl * uCurlNoiseSpeed2 * 0.01 * HZ;\n}\n\npos += (target - pos) * 0.07 * HZ;\n#endtest\n\n#test Tests.useConveyorBelt()\n\nvec3 curl = curlNoise(pos * uCurlNoiseScale0 * 0.1 + (time * uCurlTimeScale0 * 0.1));\ntarget += curl * uCurlNoiseSpeed0 * 0.01 * HZ * (locked > 0.5 ? 1.0 : 50.0);\n\npos += (target - pos) * 0.07 * HZ;\n// pos = target;\n\n#endtest\n",
+    "INPUT_P_Element_0_ParticleScenecode_2_name": "Curl Noise",
+    "INPUT_P_Element_0_ParticleScenecode_2_preset": "curl",
+    "INPUT_P_Element_7_ParticleScene_config_depth": "[-1,1]",
+    "INPUT_P_Element_7_ParticleScene_config_height": "[-1,1]",
+    "INPUT_P_Element_7_ParticleScene_config_particleCount": "1000",
+    "INPUT_P_Element_7_ParticleScene_config_width": "[-1,1]",
+    "INPUT_ParticleScenes_Total Number of Scenes: ": "6",
+    "INPUT_ParticleScenes_scene4": "water",
+    "INPUT_ParticleScenes_scene5": "outro",
+    "INPUT_ParticleScenes_scene6": "",
+    "INPUT_ParticleScenes_scene7": "",
+    "INPUT_ParticleScenes_scene0": "urban_city",
+    "INPUT_ParticleScenes_scene1": "sustainable",
+    "INPUT_ParticleScenes_scene2": "forest",
+    "INPUT_ParticleScenes_scene3": "air",
+    "INPUT_Per Scene Scaling_scene4": "[1,1,0.7]",
+    "INPUT_Per Scene Scaling_scene5": "[1,1,1]",
+    "INPUT_Per Scene Scaling_scene6": "[1,1,1]",
+    "INPUT_Per Scene Scaling_scene7": "[1,1,1]",
+    "INPUT_Per Scene Scaling_scene0": "[1,1,0.7]",
+    "INPUT_Per Scene Scaling_scene1": "[1,1,1]",
+    "INPUT_Per Scene Scaling_scene2": "[1,1,0.8]",
+    "INPUT_Per Scene Scaling_scene3": "[1,1,1]",
+    "INPUT_scenelayout_CreditsView_data": "{\"layers\":3}",
+    "INPUT_scenelayout_Hands_data": "{\"layers\":0}",
+    "INPUT_scenelayout_ImageTrain_data": "{\"layers\":1}",
+    "INPUT_scenelayout_LandingScene_data": "{\"layers\":14,\"groups\":1}",
+    "INPUT_scenelayout_ParticleScene_data": "{\"layers\":11}",
+    "INPUT_scenelayout_ParticleSky_data": "{\"layers\":3}",
+    "INPUT_scenelayout_RenderCube_data": "{\"layers\":0}",
+    "INPUT_scenelayout_TheFieldView_data": "{\"layers\":1}",
+    "INPUT_scenelayout_mousefluid_data": "{\"layers\":1}",
+    "INPUT_scenelayout_scene0_ImageConveyor_data": "{\"layers\":2}",
+    "INPUT_scenelayout_scene1_ImageConveyor_data": "{\"layers\":1}",
+    "INPUT_scenelayout_scene2_ImageConveyor_data": "{\"layers\":0}",
+    "INPUT_scenelayout_scene3_ImageConveyor_data": "{\"layers\":0}",
+    "ImageTrainShader/ImageTrainShader/Element_0_ImageTrain/uAlpha": 0.9,
+    "ImageTrainShader/ImageTrainShader/Element_1_ImageTrain/uAlpha": 0,
+    "LayeredSkyShader/LayeredSkyShader/Element_0_ParticleSky/uGrayscale": 0,
+    "LayeredSkyShader/LayeredSkyShader/Element_0_ParticleSky/uHSL": [
+        0,
+        1,
+        1
+    ],
+    "LandingSkyShader/LandingSkyShader/Element_6_LandingScene/uColor": "#63bfbe",
+    "LandingTextShader/LandingTextShader/Element_9_LandingScene/uProgress": 0,
+    "LandingTextShader/LandingTextShader/Element_9_LandingScene/_txtMap": {
+        "compressed": false,
+        "filename": "text_sustainable.png",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/text_sustainable.png"
+    },
+    "LandingTextShader/LandingTextShader/Element_9_LandingScene/_tx_tMap": {
+        "compressed": false,
+        "filename": "text_sustainable.png",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/text_sustainable.png"
+    },
+    "LandingTextShader/LandingTextShader/Element_10_LandingScene/_tx_tMap": {
+        "compressed": false,
+        "filename": "text_horizons.png",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/text_horizons.png"
+    },
+    "LandingTextShader/LandingTextShader/Element_10_LandingScene/_txtMap": {
+        "compressed": false,
+        "filename": "text_horizons.png",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/text_horizons.png"
+    },
+    "LandingTextShader/LandingTextShader/Element_10_LandingScene/uProgress": 0,
+    "LightVolume/LightVolume/Element_2_ParticleScene/_tx_tMap": {
+        "compressed": false,
+        "filename": "lightvolume.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/particles/lightvolume.jpg"
+    },
+    "LightVolume/LightVolume/Element_2_ParticleScene/_txtMap": {
+        "compressed": false,
+        "filename": "lightvolume.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/particles/lightvolume.jpg"
+    },
+    "LightVolume/LightVolume/Element_2_ParticleScene/uAlpha": 0.2,
+    "LightVolume/LightVolume/Element_2_ParticleScene/uColor": "#ffd9a3",
+    "LightVolume/LightVolume/Element_2_ParticleScene/uHueShift": 0,
+    "LightVolume/LightVolume/Element_2_ParticleScene/uRotateSpeed": 0,
+    "LightVolume/LightVolume/Element_2_ParticleScene/uScale": 5,
+    "LightVolume/LightVolume/Element_2_ParticleScene/uSeparation": 1.85,
+    "MESH_Element_0_Handsposition": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_0_Handsrotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_0_Handsscale": [
+        1,
+        1,
+        1
+    ],
+    "MESH_Element_0_ImageTrainposition": [
+        0.5,
+        1.6,
+        -70
+    ],
+    "MESH_Element_0_ImageTrainrotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_0_ImageTrainscale": [
+        6,
+        6,
+        6
+    ],
+    "MESH_Element_0_ParticleSceneposition": [
+        0,
+        -3,
+        0
+    ],
+    "MESH_Element_0_ParticleScenerotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_0_ParticleScenescale": [
+        1,
+        1,
+        1
+    ],
+    "MESH_Element_0_ParticleSkyposition": [
+        0,
+        -10,
+        0
+    ],
+    "MESH_Element_0_ParticleSkyrotation": [
+        0,
+        90,
+        90
+    ],
+    "MESH_Element_0_ParticleSkyscale": [
+        200,
+        200,
+        200
+    ],
+    "MESH_Element_0_mousefluidposition": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_0_mousefluidrotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_0_mousefluidscale": [
+        1,
+        1,
+        1
+    ],
+    "MESH_Element_0_scene0_ImageConveyorposition": [
+        6.107,
+        2,
+        -80
+    ],
+    "MESH_Element_0_scene0_ImageConveyorrotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_0_scene0_ImageConveyorscale": [
+        7,
+        7,
+        1
+    ],
+    "MESH_Element_0_scene1_ImageConveyorposition": [
+        -3.863,
+        1.631,
+        -446.628
+    ],
+    "MESH_Element_0_scene1_ImageConveyorrotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_0_scene1_ImageConveyorscale": [
+        7,
+        7,
+        1
+    ],
+    "MESH_Element_0_scene2_ImageConveyorposition": [
+        5.912,
+        2,
+        -87.712
+    ],
+    "MESH_Element_0_scene2_ImageConveyorrotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_0_scene2_ImageConveyorscale": [
+        7,
+        7,
+        1
+    ],
+    "MESH_Element_0_scene3_ImageConveyorposition": [
+        -23.381,
+        2,
+        -10
+    ],
+    "MESH_Element_0_scene3_ImageConveyorrotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_0_scene3_ImageConveyorscale": [
+        7,
+        7,
+        1
+    ],
+    "MESH_Element_10_LandingSceneposition": [
+        0.285,
+        -0.351,
+        1.5
+    ],
+    "MESH_Element_10_LandingScenerotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_10_LandingScenescale": [
+        0.4,
+        0.4,
+        0.5
+    ],
+    "MESH_Element_10_ParticleSceneposition": [
+        -0.078,
+        8.663,
+        -6.06
+    ],
+    "MESH_Element_10_ParticleScenerotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_10_ParticleScenescale": [
+        1,
+        1,
+        1
+    ],
+    "MESH_Element_11_ParticleSceneposition": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_11_ParticleScenerotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_11_ParticleScenescale": [
+        5,
+        5,
+        5
+    ],
+    "MESH_Element_13_LandingSceneposition": [
+        0,
+        -0.85,
+        6
+    ],
+    "MESH_Element_13_LandingScenerotation": [
+        -20,
+        0,
+        0
+    ],
+    "MESH_Element_13_LandingScenescale": [
+        1,
+        1,
+        1
+    ],
+    "MESH_Element_1_ImageTrainposition": [
+        0,
+        0,
+        -10
+    ],
+    "MESH_Element_1_ImageTrainrotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_1_ImageTrainscale": [
+        1,
+        1,
+        1
+    ],
+    "MESH_Element_1_LandingScenescale": [
+        1,
+        1,
+        1
+    ],
+    "MESH_Element_1_LandingSceneposition": [
+        0.013,
+        0,
+        0
+    ],
+    "MESH_Element_1_LandingScenerotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_1_ParticleSceneposition": [
+        -2.155,
+        0,
+        0
+    ],
+    "MESH_Element_1_ParticleScenerotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_1_ParticleScenescale": [
+        1,
+        1,
+        1
+    ],
+    "MESH_Element_1_scene0_ImageConveyorposition": [
+        -6.5,
+        2,
+        -120
+    ],
+    "MESH_Element_1_scene0_ImageConveyorrotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_1_scene0_ImageConveyorscale": [
+        7,
+        7,
+        1
+    ],
+    "MESH_Element_1_scene1_ImageConveyorposition": [
+        7,
+        2,
+        -221.649
+    ],
+    "MESH_Element_1_scene1_ImageConveyorrotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_1_scene1_ImageConveyorscale": [
+        7,
+        7,
+        1
+    ],
+    "MESH_Element_2_CreditsViewposition": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_2_CreditsViewrotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_2_CreditsViewscale": [
+        1,
+        1,
+        1
+    ],
+    "MESH_Element_2_ParticleSceneposition": [
+        -0.465,
+        6.326,
+        -50
+    ],
+    "MESH_Element_2_ParticleScenerotation": [
+        7.64,
+        8.83,
+        0
+    ],
+    "MESH_Element_2_ParticleScenescale": [
+        6.49,
+        6.49,
+        6.49
+    ],
+    "MESH_Element_2_scene0_ImageConveyorposition": [
+        -5,
+        2,
+        -10
+    ],
+    "MESH_Element_2_scene0_ImageConveyorrotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_2_scene0_ImageConveyorscale": [
+        7,
+        7,
+        1
+    ],
+    "MESH_Element_3_ParticleSceneposition": [
+        -6.251,
+        -3.243,
+        0
+    ],
+    "MESH_Element_3_ParticleScenerotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_3_ParticleScenescale": [
+        10,
+        10,
+        10
+    ],
+    "MESH_Element_3_ParticleSkyposition": [
+        0,
+        5,
+        -20
+    ],
+    "MESH_Element_3_ParticleSkyrotation": [
+        90,
+        0,
+        0
+    ],
+    "MESH_Element_3_ParticleSkyscale": [
+        150,
+        300,
+        150
+    ],
+    "MESH_Element_4_ParticleSceneposition": [
+        0,
+        0.31,
+        0
+    ],
+    "MESH_Element_4_ParticleScenerotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_4_ParticleScenescale": [
+        1,
+        1,
+        1
+    ],
+    "MESH_Element_5_ParticleSceneposition": [
+        -18.334,
+        10.901,
+        -87.692
+    ],
+    "MESH_Element_5_ParticleScenerotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_5_ParticleScenescale": [
+        1,
+        1,
+        1
+    ],
+    "MESH_Element_6_LandingScenescale": [
+        -100,
+        100,
+        100
+    ],
+    "MESH_Element_6_LandingSceneposition": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_6_LandingScenerotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_8_ParticleSceneposition": [
+        0,
+        0,
+        1.393
+    ],
+    "MESH_Element_8_ParticleScenerotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_8_ParticleScenescale": [
+        1,
+        1,
+        1
+    ],
+    "MESH_Element_9_LandingScenescale": [
+        0.4,
+        0.4,
+        0.4
+    ],
+    "MESH_Element_9_LandingSceneposition": [
+        -0.262,
+        0.62,
+        0.8
+    ],
+    "MESH_Element_9_LandingScenerotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_9_ParticleSceneposition": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_9_ParticleScenerotation": [
+        0,
+        0,
+        0
+    ],
+    "MESH_Element_9_ParticleScenescale": [
+        1,
+        1,
+        1
+    ],
+    "MESH_group_0_LandingSceneposition": [
+        -0.29,
+        -0.17,
+        0
+    ],
+    "MESH_group_0_LandingScenerotation": [
+        -1.4,
+        -1,
+        -40.8
+    ],
+    "MESH_group_0_LandingScenescale": [
+        1,
+        1,
+        1
+    ],
+    "SHADOW_Element_9_ParticleScenefov": 75,
+    "SHADOW_Element_9_ParticleScenefar": 400,
+    "SHADOW_Element_9_ParticleScenesize": 2048,
+    "SHADOW_Element_9_ParticleSceneposition": [
+        -5.96,
+        -36.89,
+        -55.26
+    ],
+    "SHADOW_Element_9_ParticleScenetarget": [
+        -5.86,
+        -4.29,
+        0
+    ],
+    "SceneLayout/SceneLayout/Element_3_ParticleScene/_tx_tMap": {
+        "compressed": false,
+        "filename": "lightvolume.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/particles/lightvolume.jpg"
+    },
+    "SceneLayout/SceneLayout/Element_3_ParticleScene/_txtMap": {
+        "compressed": false,
+        "filename": "lightvolume.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/particles/lightvolume.jpg"
+    },
+    "SceneParticleShader/SceneParticleShader/P_Element_0_ParticleScene/_tx_tMap": {
+        "compressed": false,
+        "filename": "matcap3.png",
+        "prefix": "assets/images",
+        "relative": "/particles",
+        "src": "assets/images//particles/matcap3.png",
+        "useCompressed": false
+    },
+    "SceneParticleShader/SceneParticleShader/P_Element_0_ParticleScene/_txtMap": {
+        "compressed": false,
+        "filename": "matcap3.png",
+        "prefix": "assets/images",
+        "relative": "/particles",
+        "src": "assets/images//particles/matcap3.png",
+        "useCompressed": false
+    },
+    "SceneParticleShader/SceneParticleShader/P_Element_0_ParticleScene/uFogDist": [
+        50,
+        100
+    ],
+    "SceneParticleShader/SceneParticleShader/P_Element_0_ParticleScene/uLightColor": "#ffe894",
+    "SceneParticleShader/SceneParticleShader/P_Element_0_ParticleScene/uLightRadius": 7,
+    "SceneParticleShader/SceneParticleShader/P_Element_0_ParticleScene/uPerfCutoff": [
+        0,
+        200
+    ],
+    "SceneParticleShader/SceneParticleShader/P_Element_0_ParticleScene/uSize": 0.5,
+    "SceneParticleShader/SceneParticleShader/P_Element_0_ParticleScene/uTransition": 1,
+    "SceneParticleShader/SceneParticleShader/P_Element_0_ParticleScene/uVRFogColor": "#ffffe1",
+    "SkyShader/SkyShader/Element_0_ParticleSky/_shaderVariants_scene_1uColor0": "#0071b8",
+    "SkyShader/SkyShader/Element_0_ParticleSky/_shaderVariants_scene_1uColor1": "#ffd500",
+    "SkyShader/SkyShader/Element_0_ParticleSky/_shaderVariants_scene_1uColor2": "#ff00c8",
+    "SkyShader/SkyShader/Element_0_ParticleSky/_shaderVariants_scene_1uColor3": "#00ff7b",
+    "SkyShader/SkyShader/Element_0_ParticleSky/uNoiseScale": 0.97,
+    "SkyShader/SkyShader/Element_0_ParticleSky/uColor0": "#77d0fd",
+    "SkyShader/SkyShader/Element_0_ParticleSky/uColor1": "#f9f3e1",
+    "SkyShader/SkyShader/Element_0_ParticleSky/uColor2": "#c7b285",
+    "SkyShader/SkyShader/Element_0_ParticleSky/uColor3": "#48cdf9",
+    "SkyShader/SkyShader/Element_0_ParticleSky/uTimeScale": 1,
+    "SkyShader_shaderVariants_scene_0uColor0": "#ffaf85",
+    "SkyShader_shaderVariants_scene_1uColor0": "#f5ffff",
+    "SkyShader_shaderVariants_scene_1uColor1": "#62a9df",
+    "SkyShader_shaderVariants_scene_1uColor2": "#79adcd",
+    "SkyShader_shaderVariants_scene_1uColor3": "#bef4d5",
+    "SkyShader_shaderVariants_scene_2uColor0": "#6b8952",
+    "SkyShader_shaderVariants_scene_2uColor1": "#aec0c2",
+    "SkyShader_shaderVariants_scene_2uColor2": "#b2bdc2",
+    "SkyShader_shaderVariants_scene_2uColor3": "#bfb9b0",
+    "SkyShader_shaderVariants_scene_3uColor0": "#ffedc7",
+    "SkyShader_shaderVariants_scene_3uColor1": "#2daff0",
+    "SkyShader_shaderVariants_scene_3uColor2": "#1ea2fa",
+    "SkyShader_shaderVariants_scene_3uColor3": "#2ec0ff",
+    "SkyShader_shaderVariants_scene_4uColor0": "#26a7f7",
+    "SkyShader_shaderVariants_scene_4uColor1": "#d8e4ee",
+    "SkyShader_shaderVariants_scene_4uColor2": "#85b1c7",
+    "SkyShader_shaderVariants_scene_4uColor3": "#a3d3ff",
+    "SkyShader_shaderVariants_scene_5uColor0": "#ffa3d4",
+    "SkyShader_shaderVariants_scene_6uColor0": "#ff9a57",
+    "SkyShader_shaderVariants_scene_7uColor0": "#ff94f6",
+    "P_Element_0_Hands_code_list_items": "[\"P_Element_0_Hands_code_169593528718505-430-886-0d7\"]",
+    "P_Element_0_ParticleScene_code_list_items": "[\"P_Element_0_ParticleScene_code_169456219866093-43b-982-55c\",\"P_Element_0_ParticleScene_code_1694648150272fa-415-81d-259\",\"P_Element_0_ParticleScene_code_169464960223005-4e5-8b3-390\"]",
+    "ParticleSceneCompositeuRGBStrength": 0.5,
+    "ParticleSceneCompositeuVignette": 1.3,
+    "RockShader/RockShader/Element_2_LandingScene/_tx_tCaustics": {
+        "compressed": false,
+        "filename": "caustics.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/caustics.jpg"
+    },
+    "RockShader/RockShader/Element_2_LandingScene/_tx_tLightmap": {
+        "compressed": "ktx2",
+        "filename": "rock_lightmap.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/rock_lightmap.jpg",
+        "useCompressed": true
+    },
+    "RockShader/RockShader/Element_2_LandingScene/_tx_tMap": {
+        "compressed": "ktx2",
+        "filename": "rock_color.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/rock_color.jpg",
+        "useCompressed": true
+    },
+    "RockShader/RockShader/Element_2_LandingScene/_txtMap": {
+        "compressed": "ktx2",
+        "filename": "rock_color.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/rock_color.jpg",
+        "useCompressed": true
+    },
+    "RockShader/RockShader/Element_2_LandingScene/_txtCaustics": {
+        "compressed": false,
+        "filename": "caustics.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/caustics.jpg"
+    },
+    "RockShader/RockShader/Element_2_LandingScene/_txtLightmap": {
+        "compressed": "ktx2",
+        "filename": "rock_lightmap.jpg",
+        "prefix": "assets/images",
+        "relative": "assets/images",
+        "src": "assets/images/landing/rock_lightmap.jpg",
+        "useCompressed": true
+    },
+    "RockShader/RockShader/Element_2_LandingScene/uProgress": 0,
+    "VolumetricLightfClamp": 1,
+    "VolumetricLightfDecay": 0.5,
+    "VolumetricLightfDensity": 0.5,
+    "VolumetricLightfExposure": 0.5,
+    "VolumetricLightfWeight": 0.5,
+    "am_AntimatterSpawn_Element_0_Handsdecay": 2,
+    "am_AntimatterSpawn_Element_0_HandsdecayRandom": [
+        0.82,
+        1.2
+    ],
+    "am_ProtonAntimatterLifecycle_P_Element_0_HandsuCurlNoiseScale": 9,
+    "am_ProtonAntimatterLifecycle_P_Element_0_HandsuCurlNoiseSpeed": 1,
+    "am_ProtonAntimatterLifecycle_P_Element_0_HandsuCurlTimeScale": 1,
+    "am_ProtonAntimatterLifecycle_P_Element_0_HandsuVelocity": 10,
+    "am_ProtonAntimatter_P_Element_0_ParticleSceneuMouseStrength": 15,
+    "am_ProtonAntimatter_P_Element_0_ParticleSceneuBeltSpeed": 0.5,
+    "am_ProtonAntimatter_P_Element_0_ParticleSceneuBreakDistance": 0,
+    "am_ProtonAntimatter_P_Element_0_ParticleSceneuCurlNoiseScale": 0.5,
+    "am_ProtonAntimatter_P_Element_0_ParticleSceneuCurlNoiseScale0": 1.5,
+    "am_ProtonAntimatter_P_Element_0_ParticleSceneuCurlNoiseScale2": 0.5,
+    "am_ProtonAntimatter_P_Element_0_ParticleSceneuCurlNoiseSpeed": 5.04,
+    "am_ProtonAntimatter_P_Element_0_ParticleSceneuCurlNoiseSpeed0": 2,
+    "am_ProtonAntimatter_P_Element_0_ParticleSceneuCurlNoiseSpeed2": 2.42,
+    "am_ProtonAntimatter_P_Element_0_ParticleSceneuCurlTimeScale": 4.2,
+    "am_ProtonAntimatter_P_Element_0_ParticleSceneuCurlTimeScale0": 1,
+    "am_ProtonAntimatter_P_Element_0_ParticleSceneuCurlTimeScale2": 2,
+    "am_ProtonAntimatter_P_Element_0_ParticleSceneuVRTransition": 0.1,
+    "groupBridge_LandingScene_groups": 2,
+    "groupBridge_sl_LandingScene_group_1_deleted": true,
+    "sl_CreditsView_3_deleted": true,
+    "sl_CreditsView_2_deleted": true,
+    "sl_LandingScene_0_deleted": true,
+    "sl_LandingScene_14_deleted": true,
+    "sl_LandingScene_12_deleted": true,
+    "sl_LandingScene_13_deleted": true,
+    "sl_LandingScene_4_deleted": true,
+    "sl_LandingScene_7_deleted": true,
+    "sl_ParticleScene_7_deleted": true,
+    "sl_ParticleScene_8_deleted": true,
+    "sl_ParticleScene_11_deleted": true,
+    "sl_ParticleScene_3_deleted": true,
+    "sl_ParticleSky_1_deleted": true,
+    "sl_scene1_ImageConveyor_0_deleted": true,
+    "undefined": "#000000"
+}

@@ -1,0 +1,59 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Node.js (if used for development)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Build outputs (if applicable)
+dist/
+build/
+out/
+
+# Logs
+logs/
+*.log
+
+# Environment variables (but we don't have any secrets here)
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Documentation build artifacts (if using doc generators)
+docs/_build/
+
+# IMPORTANT: DO NOT IGNORE .kiro DIRECTORY
+# The .kiro directory is REQUIRED for KIROWEEN 2026 submission
+# DO NOT add .kiro/ to this file
