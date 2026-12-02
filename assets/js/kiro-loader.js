@@ -675,15 +675,17 @@
       // Unpause again after 300ms
       setTimeout(unpauseNuke, 300);
       
+      // REMOVED: Particles route navigation causes errors with complex dependencies
+      // Keep on landing scene for showcase deployment
       // Set router state to particles
-      if (typeof AppState !== 'undefined') {
-        try {
-          AppState.set('Router/state', 'particles');
-          console.log('[KIRO LOADER] Navigated to particles route');
-        } catch (e) {
-          console.warn('[KIRO LOADER] Could not set Router/state:', e);
-        }
-      }
+      // if (typeof AppState !== 'undefined') {
+      //   try {
+      //     AppState.set('Router/state', 'particles');
+      //     console.log('[KIRO LOADER] Navigated to particles route');
+      //   } catch (e) {
+      //     console.warn('[KIRO LOADER] Could not set Router/state:', e);
+      //   }
+      // }
       
       // Small delay before exit for visual polish and scene activation
       setTimeout(() => {
