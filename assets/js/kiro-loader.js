@@ -9,10 +9,10 @@
 
   // Configuration
   const CONFIG = {
-    minDuration: 3500,        // Minimum visual duration (increased for scene init)
-    maxDuration: 10000,       // Maximum wait time
-    counterSpeed: 60,         // Counter animation speed
-    exitDuration: 1200,       // Exit animation duration
+    minDuration: 2000,        // Minimum visual duration (fast loading)
+    maxDuration: 6000,        // Maximum wait time
+    counterSpeed: 80,         // Counter animation speed (faster)
+    exitDuration: 800,        // Exit animation duration (faster)
   };
 
   // State
@@ -648,7 +648,7 @@
       // Small delay before exit for visual polish and scene activation
       setTimeout(() => {
         createExitAnimation();
-      }, 600); // Increased delay to let scene fully activate
+      }, 300); // Quick exit for fast experience
     }
   }
 
